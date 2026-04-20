@@ -1,0 +1,576 @@
+.slider-range {
+	display: block;
+	width: 100%;
+	margin: 0;
+	-webkit-appearance: none;
+	appearance: none;
+	height: 4px;
+	border-radius: 999px;
+	background: #c7d2fe;
+	outline: none;
+}
+
+.slider-range::-webkit-slider-thumb {
+	-webkit-appearance: none;
+	appearance: none;
+	width: 14px;
+	height: 14px;
+	border-radius: 50%;
+	background: #4f46e5;
+	border: 0;
+	box-shadow: 0 0 0 4px rgba(79, 70, 229, .16);
+	cursor: pointer;
+}
+
+.slider-range::-moz-range-thumb {
+	width: 14px;
+	height: 14px;
+	border-radius: 50%;
+	background: #4f46e5;
+	border: 0;
+	box-shadow: 0 0 0 4px rgba(79, 70, 229, .16);
+	cursor: pointer;
+}
+
+.brein-recordings-header {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 16px;
+	flex-wrap: wrap;
+	margin-bottom: 16px;
+}
+
+.brein-recordings-header h1 {
+	margin-bottom: 6px;
+}
+
+.brein-recordings-header p {
+	margin: 0;
+	color: #50575e;
+}
+
+.brein-recordings-nav {
+	margin: 0 0 16px;
+}
+
+.brein-recordings-metrics {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 16px;
+	margin: 16px 0 24px;
+}
+
+.brein-recordings-metric,
+.brein-recordings-session {
+	background: #fff;
+	border: 1px solid #e6e6e6;
+	border-radius: 12px;
+}
+
+.brein-recordings-metric {
+	padding: 16px;
+}
+
+.brein-recordings-metric__label {
+	margin: 0 0 8px;
+	font-size: 12px;
+	font-weight: 600;
+	color: #50575e;
+	text-transform: uppercase;
+	letter-spacing: .04em;
+}
+
+.brein-recordings-metric__value {
+	margin: 0;
+	font-size: 28px;
+	line-height: 1;
+	color: #1d2327;
+}
+
+.brein-recordings-list {
+	display: grid;
+	gap: 16px;
+}
+
+.brein-recordings-session {
+	overflow: hidden;
+}
+
+.brein-recordings-session__summary {
+	display: grid;
+	grid-template-columns: minmax(0, 2fr) repeat(4, minmax(0, 1fr));
+	gap: 12px;
+	padding: 16px;
+	align-items: center;
+}
+
+.brein-recordings-session__summary-link {
+	text-decoration: none;
+	color: inherit;
+	display: block;
+	transition: background-color .22s ease, transform .22s ease, box-shadow .22s ease;
+}
+
+.brein-recordings-session__summary-link:hover {
+	background: #fbfbfb;
+	box-shadow: inset 0 0 0 1px #dcdcde;
+}
+
+.brein-recordings-session__meta-label {
+	display: block;
+	margin-bottom: 6px;
+	font-size: 11px;
+	font-weight: 600;
+	color: #777;
+	text-transform: uppercase;
+	letter-spacing: .04em;
+}
+
+.brein-recordings-session__meta-value {
+	display: block;
+	color: #1d2327;
+	word-break: break-word;
+}
+
+.brein-recordings-session__flow {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.brein-recordings-chip {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 6px 10px;
+	border-radius: 999px;
+	background: #f6f7f7;
+	border: 1px solid #e1e3e5;
+	font-size: 12px;
+}
+
+.brein-recordings-chip--page {
+	background: #eef7ff;
+	border-color: #cfe3fb;
+}
+
+.brein-recordings-chip--click {
+	background: #f5f4ff;
+	border-color: #ddd7ff;
+}
+
+.brein-recordings-session__body {
+	border-top: 1px solid #f0f0f0;
+	padding: 16px;
+}
+
+.brein-recordings-session--player {
+	border-radius: 18px;
+	overflow: hidden;
+}
+
+.brein-recordings-player {
+	display: grid;
+	grid-template-columns: 280px minmax(0, 1fr);
+	min-height: 780px;
+	background: #f5f7fb;
+}
+
+.brein-recordings-player__sidebar {
+	background: #fff;
+	border-right: 1px solid #e6eaf2;
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+}
+
+.brein-recordings-player__sidebar-head {
+	padding: 16px;
+	border-bottom: 1px solid #eef2f7;
+	display: grid;
+	gap: 12px;
+}
+
+.brein-recordings-player__sidebar-title {
+	margin: 0;
+	font-size: 13px;
+	font-weight: 700;
+	letter-spacing: .04em;
+	text-transform: uppercase;
+	color: #667085;
+}
+
+.brein-recordings-player__sidebar-body {
+	padding: 10px;
+	overflow: auto;
+	max-height: 780px;
+}
+
+.brein-recordings-player__main {
+	display: grid;
+	grid-template-rows: auto minmax(0, 1fr) auto;
+	min-width: 0;
+}
+
+.brein-recordings-player__topbar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	padding: 14px 18px;
+	background: #fff;
+	border-bottom: 1px solid #e6eaf2;
+}
+
+.brein-recordings-player__meta {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	flex-wrap: wrap;
+	color: #667085;
+	font-size: 12px;
+}
+
+.brein-recordings-player__meta strong {
+	color: #111827;
+	font-weight: 600;
+}
+
+.brein-recordings-player__stage {
+	padding: 22px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 0;
+}
+
+.brein-recordings-preview {
+	background: #eef2f7;
+	border: 1px solid #dbe2ea;
+	border-radius: 20px;
+	overflow: hidden;
+	position: relative;
+	transition: border-color .24s ease, box-shadow .24s ease;
+	width: 100%;
+	max-width: 1120px;
+	box-shadow: 0 18px 40px rgba(15, 23, 42, .08);
+}
+
+.brein-recordings-preview__bar {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 10px 12px;
+	border-bottom: 1px solid #e1e3e5;
+	background: #fff;
+}
+
+.brein-recordings-preview__dot {
+	width: 10px;
+	height: 10px;
+	border-radius: 50%;
+	background: #d63638;
+	box-shadow: 16px 0 0 #dba617, 32px 0 0 #00a32a;
+	margin-right: 32px;
+	flex: 0 0 auto;
+}
+
+.brein-recordings-preview__url {
+	font-size: 12px;
+	color: #50575e;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.brein-recordings-preview__frame-wrap {
+	position: relative;
+	padding: 18px;
+	background: linear-gradient(180deg, #f8fafc 0%, #eef2f7 100%);
+}
+
+.brein-recordings-preview__frame {
+	width: 100%;
+	height: 620px;
+	border: 0;
+	display: block;
+	background: #fff;
+	opacity: 1;
+	transition: opacity .32s ease, filter .32s ease, transform .32s ease;
+	border-radius: 14px;
+	box-shadow: 0 8px 28px rgba(15, 23, 42, .08);
+}
+
+.brein-recordings-preview.is-loading .brein-recordings-preview__frame {
+	opacity: .55;
+	filter: saturate(.92);
+	transform: scale(.995);
+}
+
+.brein-recordings-preview__empty {
+	padding: 24px;
+	color: #50575e;
+}
+
+.brein-recordings-preview__cursor {
+	position: absolute;
+	width: 26px;
+	height: 26px;
+	transform: translate(-18%, -10%) scale(.72);
+	opacity: 0;
+	pointer-events: none;
+	transition: left .24s cubic-bezier(.22, 1, .36, 1), top .24s cubic-bezier(.22, 1, .36, 1), opacity .18s ease, transform .24s cubic-bezier(.22, 1, .36, 1);
+	z-index: 4;
+	filter: drop-shadow(0 4px 10px rgba(0, 0, 0, .18));
+	background: center/contain no-repeat;
+}
+
+.brein-recordings-preview__cursor.is-visible {
+	opacity: 1;
+	transform: translate(-50%, -50%) scale(1);
+}
+
+.brein-recordings-player__controls {
+	background: #fff;
+	border-top: 1px solid #e6eaf2;
+	padding: 14px 18px 18px;
+	display: grid;
+	gap: 12px;
+}
+
+.brein-recordings-player__scrubber {
+	display: grid;
+	gap: 8px;
+}
+
+.brein-recordings-slider_div {
+	width: 100%;
+}
+
+.brein-recordings-player__timebar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	font-size: 12px;
+	color: #667085;
+}
+
+.brein-recordings-player__transport {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 14px;
+	flex-wrap: wrap;
+}
+
+.brein-recordings-player__buttons {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.brein-recordings-player__control {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 38px;
+	height: 38px;
+	border-radius: 10px;
+	border: 1px solid #d6dae3;
+	background: #fff;
+	color: #111827;
+	cursor: pointer;
+	transition: background-color .2s ease, border-color .2s ease, transform .2s ease;
+}
+
+.brein-recordings-player__control:hover {
+	background: #f8fafc;
+	border-color: #bcc4d2;
+	transform: translateY(-1px);
+}
+
+.brein-recordings-player__control--primary {
+	min-width: 104px;
+	padding: 0 14px;
+	background: #4f46e5;
+	color: #fff;
+	border-color: #4f46e5;
+}
+
+.brein-recordings-player__control--primary:hover {
+	background: #4338ca;
+	border-color: #4338ca;
+}
+
+.brein-recordings-timeline__title {
+	margin: 0;
+	font-size: 14px;
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.brein-recordings-timeline__toolbar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	margin-bottom: 10px;
+	padding: 0 4px;
+}
+
+.brein-recordings-timeline__list {
+	display: grid;
+	gap: 8px;
+}
+
+.brein-recordings-timeline__item {
+	border: 1px solid #e1e6ef;
+	border-radius: 6px;
+	background: #fff;
+	padding: 0;
+	overflow: hidden;
+	transition: border-color .22s ease, box-shadow .22s ease, transform .22s ease, background-color .22s ease;
+}
+
+.brein-recordings-timeline__btn {
+	width: 100%;
+	border: 0;
+	background: transparent;
+	padding: 4px;
+	text-align: left;
+	cursor: pointer;
+	transition: background-color .22s ease;
+}
+
+.brein-recordings-timeline__btn:hover {
+	background: #f8fafc;
+}
+
+.brein-recordings-timeline__item.is-active {
+	border-color: #4f46e5;
+	background: #f9f9ff;
+}
+
+.brein-recordings-timeline__head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 10px;
+}
+
+.brein-recordings-timeline__type {
+	display: inline-grid;
+	place-items: center;
+	width: 20px;
+	height: 20px;
+	border-radius: 999px;
+	color: #50575e;
+	background: #f3f4f6;
+}
+
+.brein-recordings-timeline__head svg {
+	display: block;
+	width: 13px;
+	height: 13px;
+}
+
+.brein-recordings-timeline__type--pageview {
+	color: #005c99;
+	background: #eef7ff;
+}
+
+.brein-recordings-timeline__type--click {
+	color: #5b21b6;
+	background: #f5f3ff;
+}
+
+.brein-recordings-inner_div {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.brein-recordings-timeline__type--mousemove {
+	color: #0a7f5a;
+	background: #ecfdf3;
+}
+
+.brein-recordings-timeline__type--scroll {
+	color: #9a6700;
+	background: #fff7e6;
+}
+
+.brein-recordings-timeline__time {
+	font-size: 12px;
+	color: #777;
+}
+
+.brein-recordings-timeline__label {
+	margin: 0px;
+	font-size: 12px;
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.brein-recordings-timeline__meta {
+	margin: 0;
+	font-size: 11px;
+	color: #50575e;
+	line-height: 1.35;
+}
+
+.brein-recordings-empty {
+	background: #fff;
+	border: 1px dashed #ccd0d4;
+	border-radius: 12px;
+	padding: 24px;
+	color: #50575e;
+}
+
+@media (max-width: 1200px) {
+	.brein-recordings-metrics {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.brein-recordings-session__summary {
+		grid-template-columns: 1fr 1fr;
+	}
+
+	.brein-recordings-player {
+		grid-template-columns: 1fr;
+	}
+
+	.brein-recordings-player__sidebar {
+		border-right: 0;
+		border-bottom: 1px solid #e6eaf2;
+	}
+
+	.brein-recordings-player__sidebar-body {
+		max-height: 260px;
+	}
+
+	.brein-recordings-preview__frame {
+		height: 420px;
+	}
+}
+
+@media (max-width: 782px) {
+	.brein-recordings-metrics {
+		grid-template-columns: 1fr;
+	}
+
+	.brein-recordings-session__summary {
+		grid-template-columns: 1fr;
+	}
+
+	.brein-recordings-player__topbar,
+	.brein-recordings-player__transport,
+	.brein-recordings-player__timebar {
+		align-items: flex-start;
+	}
+
+	.brein-recordings-preview__frame {
+		height: 320px;
+	}
+}
